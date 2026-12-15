@@ -1,0 +1,20 @@
+[project]
+name = "tubes-aka-merge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Deny Pratama", email = "165268104+denypratamas@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+tubes-aka-merge = "tubes_aka_merge:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
